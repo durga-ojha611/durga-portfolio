@@ -36,4 +36,33 @@ body {
   90% { transform: translateY(-15px); opacity: 1; }
   100% { transform: translateY(0); opacity: 1; }
 }
-/* hiiii */
+
+@keyframes techMarquee {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+.tech-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tech-marquee-track[data-playing="true"] {
+    animation: techMarquee 36s linear infinite;
+  }
+
+  .tech-marquee-container:hover .tech-marquee-track,
+  .tech-marquee-container:focus-within .tech-marquee-track {
+    animation-play-state: paused;
+  }
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

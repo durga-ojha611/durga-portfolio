@@ -8,7 +8,7 @@ export const personalInfo = {
   name: "Durga",
   firstName: "Durga",
   brandName: "Durga",
-  title: "Full Stack Developer (MERN | Next.js)",
+  title: "Full Stack Developer (Next.js | React | Node.js | Laravel)",
   location: "Delhi, India",
   phone: "+91 9311041261",
   emails: {
@@ -16,14 +16,14 @@ export const personalInfo = {
     secondary: "",
   },
   summary:
-    "Full Stack Developer (MERN/Next.js) shipping production AI apps end-to-end. Led a cross-functional frontend team at YUCI, presenting UI/UX decisions to stakeholders. Built ELAN (AI semantic search e-commerce) and Crop Doc (real-time TensorFlow.js disease detection), both live in production. Strong communicator across engineering and non-technical stakeholders, owning full deployment pipelines (Vercel, Render, Docker).",
+    "Full Stack Developer experienced in building and deploying complete web products with Next.js, React, Node.js and Laravel. Track record of leading a frontend team at Youth United Council of India, delivering 3 production client websites end-to-end at Appfinz Technology (Baksuaa, DailyCatch, Yongoy), and architecting a full-stack food delivery platform. Strong focus on clean code, security, and clear communication.",
   resumeUrl: "/durgaResume.pdf",
 };
 
 export const socialLinks = {
   github: "https://github.com/durga-ojha611",
-  linkedin: "https://linkedin.com/in/durga-ojha",
-  website: "https://elan-lime.vercel.app",
+  linkedin: "https://linkedin.com/in/durga-ojha-752327322",
+  website: "https://www.asiauniversityrankings.com/",
 };
 
 export const heroContent = {
@@ -92,6 +92,7 @@ export const technicalSkills = {
       skills: [
         { name: "Node.js", level: 85 },
         { name: "Express.js", level: 85 },
+        { name: "PHP / Laravel", level: 85 },
         { name: "MongoDB (Atlas)", level: 85 },
         { name: "MySQL", level: 80 },
         { name: "Redis", level: 80 },
@@ -139,16 +140,30 @@ export const technicalSkills = {
 // Experience (formerly Internships)
 export const experienceList = [
   {
-    organization: "Youth United Council of India (YUCI), Chennai",
-    role: "Lead Frontend Developer",
-    duration: "05/2026 – 07/2026",
+    organization: "Appfinz Technology, Delhi",
+    role: "Full Stack Developer | Web & E-commerce Development",
+    duration: "Aug 2026 – Nov 2026",
     skills: [
-      "Led AUR end-to-end — a global university ranking platform; owned UI/UX across the full Next.js + FastAPI stack, presenting design direction to founders.",
-      "Built the Comparison Matrix feature from scratch — responsive Next.js UI backed by custom FastAPI routes, coordinated with backend engineers on API contracts.",
-      "Stabilized the main branch — resolved deep UI bugs and complex merge conflicts, mentoring teammates through Git workflows.",
-      "Owned deployment architecture — Dockerized FastAPI on Render, shipped Next.js on Vercel, documented setup for the team."
+      "Delivered 3 production websites end to end, from planning to deployment: Baksuaa, DailyCatch, Yongoy.",
+      "Built responsive Next.js and React interfaces with reusable components.",
+      "Developed PHP and Laravel backends: routes, controllers, database modules, and REST APIs.",
+      "Worked directly with clients, confirming requirements and reporting progress clearly.",
+      "Collaborated via Git and code reviews; delivered all tasks on schedule."
     ],
-    tech: ["Next.js", "FastAPI", "Docker", "Render", "Vercel", "Git / GitHub"],
+    tech: ["Next.js", "React.js", "PHP", "Laravel", "REST APIs", "Git / GitHub"],
+  },
+  {
+    organization: "Youth United Council of India (YUCI), Chennai",
+    role: "Lead Frontend Developer | Asian University Ranking System",
+    duration: "May 2026 – Jul 2026",
+    skills: [
+      "Led the frontend team to build the core UI of the ranking platform from scratch.",
+      "Built ranking factors, methodology, events & awards, and university comparison matrix.",
+      "Owned admin ecosystem: university self-serve portal, membership panel, and content tools.",
+      "Managed Vercel deployment and handed the codebase to the official company repository.",
+      "Presented UI/UX decisions to founders; ran Git workflows and code reviews."
+    ],
+    tech: ["Next.js", "React.js", "FastAPI", "Docker", "Vercel", "Git / GitHub"],
   },
 ];
 
@@ -207,89 +222,73 @@ export const softSkillsList = [
 
 export const projects = [
   {
-    id: "nexus",
+    id: "aur",
     number: "01",
     badge: "🚀 Live Platform",
-    title: "Nexus Engine — Deep Packet Inspection",
+    title: "AUR — Asia University Rankings",
     description:
-      "Deep Packet Inspection project featuring a high-performance C++ core processing engine, a Node.js telemetry relay, and a React/Vite frontend dashboard for real-time packet analysis and monitoring.",
-    techTags: ["C++", "Node.js", "React", "Vite", "Networking"],
-    images: ["/projects/nexus1.png", "/projects/nexus2.png"],
+      "Led AUR end-to-end — a university ranking platform indexing 994 institutions across 43 countries. Built the Rankings Engine, Institution Directory, and Comparison Matrix from scratch with a responsive Next.js UI backed by FastAPI routes, Dockerized on Render and deployed on Vercel.",
+    techTags: ["Next.js", "FastAPI", "Docker", "Render", "Vercel", "Comparison Matrix"],
+    images: [
+      "/projects/aur1.png",
+      "/projects/aur2.png",
+      "/projects/aur3.png",
+    ],
     links: {
-      github: "https://github.com/durga-ojha611/DPI",
-      demo: "",
-      explanation: "/Nexus_Engine_Explained.pdf"
+      demo: "https://www.asiauniversityrankings.com/",
     },
     isFlagship: true,
   },
   {
-    id: "cropdoc",
+    id: "baksuaa",
     number: "02",
-    badge: "AI Application",
-    title: "Crop Doc — AI-Powered Leaf Disease Detection",
+    badge: "🚀 Live Platform",
+    title: "Baksuaa — Indian Ethnic Wear Storefront",
     description:
-      "Built live leaf-disease scanning with TensorFlow.js, delivering instant chemical and natural remedies. Engineered offline scan queuing with auto-sync — diagnosis works reliably with zero connectivity. Shipped JWT authentication, a community forum, and a farmer progress-tracking dashboard.",
-    techTags: [
-      "React.js",
-      "TypeScript",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "Tailwind CSS",
-      "Framer Motion",
-      "TensorFlow.js",
+      "Full-featured Indian ethnic wear e-commerce storefront showcasing curated collections across Festive Edits, Co-Ord Sets, Anarkali & Suit Sets, and Sarees. Built with editorial hero sliders, New Arrivals quick-add cards, wishlist and shopping bag state, sale pricing, and direct WhatsApp customer support.",
+    techTags: ["E-Commerce", "React", "Next.js", "Tailwind CSS", "Responsive UI"],
+    images: [
+      "/projects/baksua1.png",
+      "/projects/baksua2.png",
+      "/projects/baksua3.png",
     ],
-    images: ["/projects/crop1.png", "/projects/crop2.png", "/projects/crop3.png"],
     links: {
-      github: "https://github.com/durga-ojha611",
-      demo: "https://crop-doc-r5gu.vercel.app/",
-      explanation: "/crop-doc-why-what-how.pdf"
+      demo: "https://baksuaa.com/",
     },
     isFlagship: false,
   },
   {
-    id: "aur",
+    id: "dailycatch",
     number: "03",
-    badge: "🎓 Internship Project",
-    title: "AUR — Global University Ranking Platform",
+    badge: "🚀 Live Platform",
+    title: "Daily Catch — Fresh Seafood & Meat Delivery",
     description:
-      "Led AUR end-to-end — a global university ranking platform. Built the Comparison Matrix feature from scratch with a responsive Next.js UI backed by custom FastAPI routes. Owned the deployment architecture by Dockerizing FastAPI on Render and shipping Next.js on Vercel.",
-    techTags: [
-      "Next.js",
-      "FastAPI",
-      "Docker",
-      "Render",
-      "Vercel",
-      "Git",
+      "Built with PHP & Laravel, an online fresh seafood and meat delivery storefront featuring instant catalog search, store location switching, OTP-based customer authentication, category browsing across Sea Fish, Freshwater Fish, Prawns, and Crabs, same-day delivery slot scheduling, and WhatsApp order support.",
+    techTags: ["PHP", "Laravel", "E-Commerce", "OTP Auth", "Storefront UI"],
+    images: [
+      "/projects/dailycatch1.png",
+      "/projects/dailycatch2.png",
     ],
-    images: ["/projects/aur1.png", "/projects/aur2.png", "/projects/aur3.png"],
     links: {
-      github: "https://github.com/durga-ojha611",
-      demo: "https://aur-tau.vercel.app",
+      demo: "https://dailycatchfishshop.com/",
     },
     isFlagship: false,
   },
   {
-    id: "elan",
+    id: "yongoy",
     number: "04",
     badge: "🚀 Live Platform",
-    title: "ELAN — AI-Powered Luxury E-Commerce",
+    title: "Yongoy — Cleaning Services & Price Estimator",
     description:
-      "Engineered AI semantic search with MongoDB Atlas Vector Search + OpenAI embeddings (1536-D). Shipped a high-performance SSR storefront on Next.js 16, powered by a scalable Node/Express backend. Built hydration-safe Zustand persistence — eliminated session, cart, and theme bugs across reloads.",
-    techTags: [
-      "Next.js 16",
-      "React",
-      "Node.js",
-      "Express.js",
-      "MongoDB Atlas",
-      "OpenAI API",
-      "Zustand",
-      "Tailwind CSS",
+      "Built with PHP & Laravel, a commercial and residential cleaning services platform serving Delhi NCR with segmented service catalogs for Offices, Clinics, Cloud Kitchens, and PGs. Includes online booking flows, customer login, and an interactive 3-step Instant Price Estimator.",
+    techTags: ["PHP", "Laravel", "Service Platform", "Price Estimator", "Booking Flow"],
+    images: [
+      "/projects/yongoy1.png",
+      "/projects/yongoy2.png",
+      "/projects/yongoy3.png",
     ],
-    images: ["/projects/elan1.png", "/projects/elan2.png", "/projects/elan3.png"],
     links: {
-      github: "https://github.com/durga-ojha611",
-      demo: "https://elan-lime.vercel.app",
+      demo: "https://yongoy.com/",
     },
     isFlagship: false,
   },
@@ -299,7 +298,7 @@ export const certificates = {
   featured: [
     {
       name: "Data Science & Generative AI",
-      issuer: "ESG Institute",
+      issuer: "ESS Institute (Compasur Edtech Pvt Ltd)",
       icon: "🤖",
       url: "/data_science_certificate.jpg",
     },

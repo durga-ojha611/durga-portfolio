@@ -1,4 +1,3 @@
-import React from 'react';
 import { experienceList } from '../data/portfolioData';
 
 const InternshipCard = ({ intern, index }) => (
@@ -75,7 +74,15 @@ const Experience = () => {
         </div>
 
         {/* Internship Cards Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 md:gap-8">
+        <div
+          className={`grid grid-cols-1 gap-6 md:gap-8 ${
+            experienceList.length === 1
+              ? 'max-w-2xl mx-auto'
+              : experienceList.length === 2
+                ? 'lg:grid-cols-2'
+                : 'lg:grid-cols-3'
+          }`}
+        >
           {experienceList.map((intern, index) => (
             <InternshipCard key={intern.organization} intern={intern} index={index} />
           ))}
